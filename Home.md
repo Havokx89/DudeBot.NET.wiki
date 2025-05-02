@@ -1,3 +1,16 @@
-Welcome to the DudeBot.NET wiki!
+# Welcome to the DudeBot.NET wiki!
 
-More is to come, at some point. 
+Refer to the sidebar on the right for a list of Wiki topics. 
+
+## Current supported games are:
+
+* Let's Go Eevee & Pikachu
+* Sword and Shield
+* Brilliant Diamond and Shining Pearl
+* Legends: Arceus
+* Scarlet and Violet
+
+**The program is intended for use online with an actual Nintendo Switch, not emulators or LAN networks.**
+
+A modded Nintendo Switch is required to run this program. 
+
