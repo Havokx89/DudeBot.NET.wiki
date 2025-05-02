@@ -43,3 +43,13 @@ A: Download the latest commit ([link to download page](https://#)), then extract
     * SWSH only: this fork of [ldn_mitm](https://github.com/Lusamine/ldn_mitm/releases/latest) allows connecting to SWSH without being online. It is necessary for Raid Bot, a helpful feature to counteract softbans and disconnects in tradebots, and optional otherwise. It is unnecessary if you choose to run usb-botbase. Note that the [official release](https://github.com/spacemeowx2/ldn_mitm/releases/latest) is very slow to update and may not work for our applications.
 * Disable any CFW-based RAM read/writing processes and cheats (e.g. via EdiZon or Checkpoint) that can shift your RAM. CaptureSight and Tesla are known to cause issues. Many layeredfs mods fall into this category.
 * All of your files need to be somewhere accessible to the bot. Do not put your bot files in OneDrive. This includes your Desktop if it's linked!
+
+# In-Game Requirements
+Ensure the game is set up correctly:
+
+* Stand in the correct area for the bot you want to run. Certain considerations are listed on the associated Bot Wiki page.
+* If you are trying to run a trade bot, ensure that you are able to trade online and have gone through the motions once to get rid of help prompts.
+* Set your text speed to Fast. This is an in-game setting.
+* Set your in-game PC to Box 1 for anything that is receiving Pokémon or trading.
+* You should be standing in the overworld without any in-game menus open when starting the bot.
+* Disable casual controls from the in-game Settings for SWSH.
