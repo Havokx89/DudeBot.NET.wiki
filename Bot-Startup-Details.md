@@ -23,7 +23,7 @@ Q: Can I use this on SM/USUM, XY/ORAS, etc?
 A: No, this only works for LGPE, SWSH, BDSP, LA, and SV. 
 
 Q: How do I install this?     
-A: Download the latest commit ([link to download page](https://#)), then extract and run the executable. Currently, only 64-bit platforms are supported.
+A: Download the latest commit ([link to download page](https://github.com/Havokx89/DudeBot.NET/releases)), then extract and run the executable. Currently, only 64-bit platforms are supported.
 
 # General Program Usage
 **For best use of DudeBot.NET, we recommend a clean installation of Atmosphère on your SD card with as few extras as needed.**
