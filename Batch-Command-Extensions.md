@@ -134,3 +134,9 @@ Value is the generation number
 ### Example: 
 Generation: 9
 Gen: 8
+
+### 15. .OriginalTrainerFriendship= → Friendship 
+Value can be between 0 & 255, setting it lower than the Base Friendship will return it as suspicious. 
+Will require TID/SID/OT/OTGender/Version to be the same as the current save file to be visible in-game. 
+### Example: 
+Friendship: 255
