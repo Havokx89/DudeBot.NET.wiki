@@ -101,6 +101,7 @@ Value can only be Random
 Moves: Random
 
 ### 8. .MetLevel= → Met Level
+Setting the value to 1 will always yield a Pokémon encountered as an Egg. 
 ### Example: 
 Met Level: 25
 
@@ -124,18 +125,7 @@ Handles the same as EVs or IVs up to a maximum of 10
 ### Example:
 GVs: 2 HP / 3 Atk / 4 Def / 5 SpA / 6 SpD / 7 Spe
 
-### 13. =WasEgg= → Hatched
-Value is either True or False
-### Example: 
-Hatched: True
-
-### 14. =Generation= → Generation or Gen 
-Value is the generation number
-### Example: 
-Generation: 9
-Gen: 8
-
-### 15. .OriginalTrainerFriendship= → Friendship 
+### 13. .OriginalTrainerFriendship= → Friendship 
 Value can be between 0 & 255, setting it lower than the Base Friendship will return it as suspicious. 
 Will require TID/SID/OT/OTGender/Version to be the same as the current save file to be visible in-game. 
 ### Example: 
