@@ -9,6 +9,7 @@ Refer to the sidebar on the right for a list of Wiki topics.
 * Brilliant Diamond and Shining Pearl
 * Legends: Arceus
 * Scarlet and Violet
+* Legends: ZA
 
 **The program is intended for use online with an actual Nintendo Switch, not emulators or LAN networks.**
 
